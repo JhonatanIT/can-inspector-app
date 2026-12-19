@@ -11,7 +11,7 @@ val composeBomVersion = "2026.12.00"
 val lifecycleVersion = "2.11.1"
 val navigationComposeVersion = "2.10.2"
 val coreKtxVersion = "1.20.0"
-val activityComposeVersion = "1.13.0"
+val activityComposeVersion = "1.13.1"
 
 // Configure the Android application extension (AGP 9+ new DSL)
 configure<ApplicationExtension> {
